@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Review</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-top: 20px;
+        }
+
+        form {
+            width: 500px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        fieldset {
+            border: none;
+            margin-bottom: 20px;
+        }
+
+        legend {
+            font-size: 18px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        input[type="submit"],
+        input[type="reset"] {
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover,
+        input[type="reset"]:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="text-align: center; color: rgb(37, 37, 54);">Movie Review</h1>
+    <form>
+        <fieldset>
+            <legend>Movie Details</legend>
+            <label for="movieName">Movie Name:</label>
+            <img src="pspk.jpg" alt="gabbar singh" style="width: 100%; height: auto; margin-bottom: 15px;">
+            <input type="text" id="movieName" name="movieName" value="Gabbar Singh" readonly>
+            <label for="Hero Name">Hero Name:</label>
+            <input type="text" id="Hero Name" name="Hero Name" value="Pawan Kalyan" readonly>
+            <label for="Heroine Name">Heroine Name:</label>
+            <input type="text" id="Heroine Name" name="Heroine Name" value="Sruthi Hasan" readonly>
+
+            <label for="reviewDate">Review Date:</label>
+            <input type="date" id="reviewDate" name="reviewDate" required>
+
+            <label for="rating">Rating (1-5):</label>
+            <select id="rating" name="rating" required>
+                <option value="">Select Rating</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+            </select>
+            <br><br>
+            <label>Hero rating:</label>
+            <input type="radio" id="good" name="heroRating" value="good" required>good
+            <input type="radio" id="bad" name="heroRating" value="bad" required>bad
+            <input type="radio" id="worse" name="heroRating" value="worse" required>worse
+            <br><br>
+            <label>Heroine rating:</label>
+            <input type="radio" id="good" name="heroineRating" value="good" required>good
+            <input type="radio" id="bad" name="heroineRating" value="bad" required>bad
+            <input type="radio" id="worse" name="heroineRating" value="worse" required>worse
+            <br><br>
+            <label for="comments">Comments:</label>
+            <textarea id="comments" name="comments" rows="4"></textarea>
+            <br><br>
+            <input type="submit" value="Submit Review">
+            <input type="reset" value="Reset">
+        </fieldset>
+    </form>
+</body>
+</html>

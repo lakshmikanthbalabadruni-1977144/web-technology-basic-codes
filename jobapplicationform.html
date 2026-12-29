@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Application Form</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+        }
+        .container {
+            width: 450px;
+            margin: 30px auto;
+            padding: 25px;
+            background-color: white;
+            border-radius: 10px;
+        }
+        h1 {
+            text-align: center;
+            color: blue;
+        }
+        input, select, textarea {
+            width: 95%;
+            padding: 10px;
+            margin: 8px 0;
+        }
+        button {
+            background-color: rgb(95, 95, 195);
+            color: white;
+            padding: 12px;
+            border: none;
+            width: 100%;
+            cursor: pointer;
+        }
+        h3{
+            color: blue;
+        }
+        label{
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Job Application Form</h1>
+    <form>
+        <h3>Personal Details</h3>
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your name" required>
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email" required>
+        <label>Phone Number:</label>
+        <input type="tel" placeholder="Enter phone number">
+        <label>Date of Birth:</label>
+        <input type="date">
+        <label>Gender:</label>
+        <select>
+            <option>Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+        <h3>Educational Details</h3>
+        <label>Qualification:</label>
+        <select>
+            <option>Select Qualification</option>
+            <option>10th</option>
+            <option>Intermediate</option>
+            <option>Degree</option>
+            <option>B.Tech</option>
+            <option>M.Tech</option>
+        </select>
+        <label>College Name:</label>
+        <input type="text" placeholder="Enter college name">
+        <h3>Job Details</h3>
+        <label>Applying For:</label>
+        <select>
+            <option>Select Job</option>
+            <option>Software Developer</option>
+            <option>Web Developer</option>
+            <option>Cyber Security Analyst</option>
+            <option>Data Analyst</option>
+        </select>
+        <label>Skills:</label>
+        <textarea rows="3" placeholder="Enter your skills"></textarea>
+        <label>Upload Resume:</label>
+        <input type="file">
+        <br><br>
+        <button type="submit">Submit Application</button>
+        <br><br>
+        <button type="reset">Reset</button>
+    </form>
+</div>
+</body>
+</html>

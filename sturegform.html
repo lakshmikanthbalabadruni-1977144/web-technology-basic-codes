@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-top: 20px;
+        }
+
+        form {
+            width: 500px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        fieldset {
+            border: none;
+            margin-bottom: 20px;
+        }
+
+        legend {
+            font-size: 18px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        input[type="submit"],
+        input[type="reset"] {
+            padding: 10px 20px;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+        }
+
+        input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        input[type="reset"] {
+            background-color: #f44336;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 align="center">Student Registration Form</h1>
+
+    <form>
+        <fieldset>
+            <legend style="text-align: center;">Personal Details</legend>
+
+            <label>First Name:</label>
+            <input type="text" name="name" placeholder="Enter your first name" required>
+            <br><br>
+
+            <label>Last Name:</label>
+            <input type="text" name="name" placeholder="Enter your last name" required>
+            <br><br>
+
+            <label>Date of Birth:</label>
+            <input type="date" name="dob">
+            <br><br>
+
+            <label>Gender:</label>
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+            <br><br>
+
+            <label>Email:</label>
+            <input type="email" name="email" placeholder="Enter email">
+            <br><br>
+
+            <label>Mobile Number:</label>
+            <input type="tel" name="mobile" placeholder="Enter mobile number">
+            <br><br>
+
+            <label>Address:</label>
+            <textarea name="address" rows="3" cols="30"></textarea>
+            <br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend style="text-align: center;">Academic Details</legend>
+            <label>Course:</label>
+            <select name="course">
+                <option>Select Course</option>
+                <option>B.Tech</option>
+                <option>BCA</option>
+                <option>B.Sc</option>
+                <option>MCA</option>
+                <option>MBA</option>
+            </select>
+            <br><br>
+
+            <label>Branch:</label>
+            <select name="branch">
+                <option>Select Branch</option>
+                <option>Computer Science</option>
+                <option>Cyber Security</option>
+                <option>Information Technology</option>
+                <option>Electronics</option>
+                <option>Mechanical</option>
+            </select>
+            <br><br>
+
+            <label>Year:</label>
+            <select name="year">
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+            </select>
+            <br><br>
+
+            <label>10th board marks:</label>
+            <input type="integer" name="marks">
+            <br><br>
+
+            <label>12th board marks:</label>
+            <input type="integer" name="marks">
+            <br><br>
+
+            <label>Upload Photo:</label>
+            <input type="file" name="photo" accept="image/*">
+            <br><br>
+        </fieldset>
+
+        <br>
+
+        <label>
+            <input type="checkbox" required>
+            I declare that the above information is correct.
+        </label>
+        <br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+
+    </form>
+
+</body>
+</html>
